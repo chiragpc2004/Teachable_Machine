@@ -165,11 +165,11 @@ strong {
   cursor: pointer;
   text-decoration: none;
   white-space: nowrap;
+  /* Opacity (disabled ↔ enabled) and colour change instantly: a fading button would briefly
+     show low-contrast text. Only the hover fill and the press scale animate. */
   transition:
     background-color 0.2s var(--ease),
-    color 0.2s var(--ease),
-    transform 0.25s var(--spring),
-    opacity 0.2s var(--ease);
+    transform 0.25s var(--spring);
 }
 .btn:hover:not(:disabled):not(.btn--disabled) {
   background: var(--fill-hover);
