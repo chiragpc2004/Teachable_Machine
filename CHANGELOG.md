@@ -6,6 +6,10 @@ Notable changes, newest first. Versions follow [semantic versioning](https://sem
 
 ### Changed
 
+- **New look, after Apple's design guidelines:** the system font (SF Pro on Apple devices), Apple's text sizes and system colours, white rounded cards on a grey background, capsule buttons with 44 px touch targets, a translucent toolbar, red for destructive actions, and small press and entrance animations (off with reduced motion).
+- **Dark mode** that follows the device setting. Every text colour meets WCAG AA in both appearances.
+- The custom font (Atkinson Hyperlegible Next) was removed, so there are no font files to download.
+
 - Renamed from the working name "Teachable" to **Eyebright**. Project files, saved data and the downloaded model now use the new name. There were no public users yet, so nothing needed migrating.
 
 ## [0.1.0]: first public release (not yet deployed)

@@ -49,9 +49,9 @@ Zip paths are never written to disk. They're only used to group images into clas
 
 ## Dependencies
 
-- **Runtime:** React, TensorFlow.js, fflate, idb-keyval, and a self-hosted font. That's all.
+- **Runtime:** React, TensorFlow.js, fflate and idb-keyval. That's all. Text uses the device's system font, so no font files are loaded.
 - `npm audit` reports **0 known vulnerabilities** (checked 2026-11-27, after upgrading the Vitest dev dependency from 3 to 5).
-- Model weights and fonts are self-hosted, so there's no CDN dependency at runtime.
+- Model weights are self-hosted, so there's no CDN dependency at runtime.
 - Phase 10 adds Dependabot for update PRs.
 
 ## Reporting a problem

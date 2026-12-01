@@ -63,7 +63,7 @@ export default function ClassCard({
           {canRemove && (
             <button
               type="button"
-              className="btn btn--quiet btn--small"
+              className="btn btn--quiet btn--destructive btn--small"
               onClick={onRemove}
               disabled={disabled}
               aria-label={`Remove class ${cls.name}`}
@@ -114,7 +114,7 @@ export default function ClassCard({
               {picker}
               <button
                 type="button"
-                className="btn btn--quiet btn--small"
+                className="btn btn--quiet btn--destructive btn--small"
                 onClick={onClear}
                 disabled={disabled}
               >
