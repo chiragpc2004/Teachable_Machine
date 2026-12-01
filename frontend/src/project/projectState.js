@@ -13,17 +13,19 @@ export const MAX_CLASSES = 10;
  * One colour per class, kept for the class's lifetime (so deleting a class doesn't recolour
  * the others). All are ≥3:1 against white for bars and stripes; they're never used for text.
  */
+// Apple's system colours (light appearance): blue, orange, green, purple, pink, teal, indigo,
+// red, brown, grey. A class stores the index, so changing a colour here never breaks a project.
 export const CLASS_COLORS = [
-  '#2563EB',
-  '#D9480F',
-  '#0F8A5F',
-  '#7C3AED',
-  '#C2185B',
-  '#0E7490',
-  '#B7791F',
-  '#5F7F12',
-  '#8D5A2B',
-  '#52606D',
+  '#007AFF',
+  '#FF9500',
+  '#34C759',
+  '#AF52DE',
+  '#FF2D55',
+  '#30B0C7',
+  '#5856D6',
+  '#FF3B30',
+  '#A2845E',
+  '#8E8E93',
 ];
 
 export function nextColor(classes) {

@@ -271,23 +271,25 @@ export default function App() {
       data-backend={engine.status.backend ?? ''}
     >
       <header className="topbar">
-        <span className="brand">
-          <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width="24" height="24" />
-          {APP_NAME}
-        </span>
-        <nav className="topbar__actions" aria-label="Project">
-          <button type="button" className="btn btn--quiet btn--small" onClick={newProject} disabled={busy}>
-            New project
-          </button>
-          <button
-            type="button"
-            className="btn btn--quiet btn--small"
-            onClick={exportProject}
-            disabled={busy || totalSamples === 0}
-          >
-            Save project file
-          </button>
-        </nav>
+        <div className="topbar__inner">
+          <span className="brand">
+            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width="24" height="24" />
+            {APP_NAME}
+          </span>
+          <nav className="topbar__actions" aria-label="Project">
+            <button type="button" className="btn btn--quiet btn--small" onClick={newProject} disabled={busy}>
+              New project
+            </button>
+            <button
+              type="button"
+              className="btn btn--quiet btn--small"
+              onClick={exportProject}
+              disabled={busy || totalSamples === 0}
+            >
+              Save project file
+            </button>
+          </nav>
+        </div>
       </header>
 
       {engine.status.state === 'error' ? (
@@ -373,7 +375,7 @@ export default function App() {
               {project.classes.length < MAX_CLASSES && (
                 <button
                   type="button"
-                  className="btn btn--dashed btn--block"
+                  className="btn btn--add btn--block"
                   onClick={() => dispatch({ type: 'addClass' })}
                   disabled={busy}
                 >
